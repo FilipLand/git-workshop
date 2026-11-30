@@ -9,3 +9,9 @@ Abre index.html en el navegador.
 1. Abre index.html en tu navegador
 2. Pulsa el botón para conseguir puntos.
 3. Intenta llegar a 20 puntos.
+
+## Equipo de desarrollo
+
+- A: Nombre del desarrollador A.
+- B: Nombre del desarrollador B.
+- C: Nombre del desarrollador C.
